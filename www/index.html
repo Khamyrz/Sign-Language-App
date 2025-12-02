@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: gap: https://ssl.gstatic.com 'unsafe-eval'; style-src 'self' 'unsafe-inline'; media-src *; img-src 'self' data: content:;">
+    <meta name="format-detection" content="telephone=no">
+    <title>Sign Language Learning App</title>
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Sign Language Learning App</h1>
+        </header>
+        
+        <div class="category-buttons">
+            <button id="alphabet-btn" class="category-btn active">Alphabet</button>
+            <button id="phrases-btn" class="category-btn">Phrases</button>
+        </div>
+        
+       <div id="alphabet-section" class="section active">
+    <h2>Alphabet</h2>
+    <div class="alphabet-grid">
+        <button class="letter-btn" data-letter="A">A</button>
+        <button class="letter-btn" data-letter="B">B</button>
+        <button class="letter-btn" data-letter="C">C</button>
+        <button class="letter-btn" data-letter="D">D</button>
+        <button class="letter-btn" data-letter="E">E</button>
+        <button class="letter-btn" data-letter="F">F</button>
+        <button class="letter-btn" data-letter="G">G</button>
+        <button class="letter-btn" data-letter="H">H</button>
+        <button class="letter-btn" data-letter="I">I</button>
+        <button class="letter-btn" data-letter="J">J</button>
+        <button class="letter-btn" data-letter="K">K</button>
+        <button class="letter-btn" data-letter="L">L</button>
+        <button class="letter-btn" data-letter="M">M</button>
+        <button class="letter-btn" data-letter="N">N</button>
+        <button class="letter-btn" data-letter="O">O</button>
+        <button class="letter-btn" data-letter="P">P</button>
+        <button class="letter-btn" data-letter="Q">Q</button>
+        <button class="letter-btn" data-letter="R">R</button>
+        <button class="letter-btn" data-letter="S">S</button>
+        <button class="letter-btn" data-letter="T">T</button>
+        <button class="letter-btn" data-letter="U">U</button>
+        <button class="letter-btn" data-letter="V">V</button>
+        <button class="letter-btn" data-letter="W">W</button>
+        <button class="letter-btn" data-letter="X">X</button>
+        <button class="letter-btn" data-letter="Y">Y</button>
+        <button class="letter-btn" data-letter="Z">Z</button>
+    </div>
+</div>
+
+        
+        <div id="phrases-section" class="section">
+            <h2>Common Phrases</h2>
+            <div class="phrases-list">
+                <button class="phrase-btn" data-phrase="hello">Hello</button>
+                <button class="phrase-btn" data-phrase="how-are-you">How are you?</button>
+                <button class="phrase-btn" data-phrase="what-is-your-name">What is your name?</button>
+                <button class="phrase-btn" data-phrase="my-name-is">My name is...</button>
+                <button class="phrase-btn" data-phrase="thank-you">Thank you</button>
+                <button class="phrase-btn" data-phrase="how-old-are-you">How old are you?</button>
+                <button class="phrase-btn" data-phrase="nice-to-meet-you">Nice to meet you</button>
+                <button class="phrase-btn" data-phrase="please">Please</button>
+                <button class="phrase-btn" data-phrase="sorry">Sorry</button>
+                <button class="phrase-btn" data-phrase="yes">Yes</button>
+                <button class="phrase-btn" data-phrase="no">No</button>
+                <button class="phrase-btn" data-phrase="help">Help</button>
+                <button class="phrase-btn" data-phrase="excuse-me">Excuse me</button>
+                <button class="phrase-btn" data-phrase="i-love-you">I love you</button>
+                <button class="phrase-btn" data-phrase="good-night">Good Night</button>
+                <button class="phrase-btn" data-phrase="good-morning">Good Morning</button>
+                <button class="phrase-btn" data-phrase="goodbye">Goodbye</button>
+                <button class="phrase-btn" data-phrase="see-you-later">See you later</button>
+                <button class="phrase-btn" data-phrase="take-care">Take Care</button>
+                <button class="phrase-btn" data-phrase="congratulations">Congratulations</button>
+                <button class="phrase-btn" data-phrase="happy-birthday">Happy Birthday</button>
+                <button class="phrase-btn" data-phrase="happy-new-year">Happy New Year</button>
+                <button class="phrase-btn" data-phrase="good-luck">Good Luck</button>
+            </div>
+        </div>
+        
+        <!-- Popup Modal for Sign Display -->
+        <div id="sign-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2 id="modal-title">Sign</h2>
+                <div class="sign-content">
+                    <img id="sign-image" src="" alt="Sign Language">
+                    <button id="tutorial-btn">Watch Tutorial</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Video Tutorial Modal -->
+        <div id="video-modal" class="modal">
+            <div class="modal-content video-content">
+                <span class="close-video-btn">&times;</span>
+                <h2 id="video-title">Tutorial</h2>
+                <div class="video-container">
+                    <video id="tutorial-video" controls>
+                        <source src="" type="video/mp4">
+                        Your browser does not support the video element.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script type="text/javascript" src="setup.js"></script>
+    <script type="text/javascript" src="js/app.js"></script>
+</body>
+</html>
